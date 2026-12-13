@@ -98,7 +98,6 @@ export function page(lang) {
     ['PostgreSQL, MySQL', [S, O, R, K, T]],
     [t('AI: Claude and OpenAI APIs', 'AI: Claude ו-OpenAI API'), [S, K]],
     [t('Real time (Socket.IO)', 'זמן אמת (Socket.IO)'), [S]],
-    [t('Cloud, Docker, CI', 'ענן, Docker, CI'), [S, O, R, T]],
     [t('Right-to-left, multilingual', 'ממשקי RTL ורב-לשוניים'), [S, O, R]],
   ];
   const more = (items) => `<details><summary><span>${t('Read the full story', 'לסיפור המלא')}</span></summary><ul>${items.map(([b, p]) => `<li><b>${b}</b> ${p}</li>`).join('')}</ul></details>`;
