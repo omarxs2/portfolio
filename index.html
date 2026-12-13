@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Omar Suleiman, full-stack and AI product engineer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Omar Suleiman, full-stack and AI product engineer. React, React Native, Node.js and AI features in production.">
+<link rel="canonical" href="https://omar.itekx.co/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://omar.itekx.co/">
+<meta property="og:title" content="Omar Suleiman, full-stack and AI product engineer">
+<meta property="og:description" content="Products taken from an empty repo to people using them every day: delivery, travel, field safety and AI in production.">
+<meta property="og:image" content="https://omar.itekx.co/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141416);--ink:light-dark(#141416,#f4f4f2);--soft:light-dark(#55555c,#b4b4ba);--line:light-dark(#dcdce0,#36363c);--or:#ff5c00;--ye:#ffc400;--bl:#2b59e8;--ni:#141d42;--link:light-dark(#1d48cf,#9db4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Alexandria,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1{font-weight:800;font-size:clamp(34px,5.2vw,52px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h3{font-weight:700;font-size:18px;line-height:1.3}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:16px;font-weight:500;font-size:15px}
+nav b{margin-inline-end:auto;font-weight:800}
+nav a{padding-block:10px;text-decoration:none}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding-block:clamp(20px,4vw,52px) clamp(24px,3.4vw,44px)}
+.top p{font-size:17px;color:var(--soft);max-width:54ch}
+.poster{display:grid;grid-template-columns:1.15fr 1.15fr .8fr 1fr;height:clamp(230px,37vw,460px)}
+.poster a{position:relative;overflow:hidden;display:block}
+.poster img{position:absolute;display:block}
+.poster span{position:absolute;inset-inline-start:14px;top:12px;font-weight:700;font-size:clamp(13px,1.4vw,18px);z-index:2}
+.p1{background:var(--or);color:#12161c}.p1 img{width:88%;left:6%;top:-22%;clip-path:inset(33.4% 13.2% 0 13.2% round 26px 26px 0 0)}
+.p2{background:var(--ye);color:#16181d}.p2 svg{position:absolute;width:74%;left:13%;top:50%;transform:translateY(-54%)}
+.p2:after,.so:after{content:"";position:absolute;inset:auto 0 0;height:22px;background:repeating-linear-gradient(135deg,#16181d 0 14px,var(--ye) 14px 28px)}
+.p3{background:var(--bl);color:#fff}.p3{display:flex!important;flex-direction:column;justify-content:center;gap:clamp(8px,1.2vw,16px);padding:44px 9% 14px}.p3 i{font-style:normal;background:#d9fdd3;color:#12201a;border-radius:14px 14px 4px 14px;padding:clamp(8px,1.1vw,14px) clamp(10px,1.3vw,16px);font-size:clamp(13px,1.35vw,17px);font-weight:500;line-height:1.5;width:88%;align-self:flex-start}.p3 .r{background:#fff;color:#16181d;border-radius:12px;align-self:flex-end}.p3 b{display:block;font-size:1.2em}.p3 u{text-decoration:none;display:flex;justify-content:space-between;border-top:1px solid #dcdce0;padding-top:3px;margin-top:3px}.p3 em{font-style:normal;font-weight:700}
+.p4{background:var(--ni);color:#fff}.p4 img{height:112%;width:auto;max-width:none;right:0;bottom:-2%}.p4 span{color:#fff;background:var(--ni);inset:0 0 auto;padding:12px 14px}
+.case{position:relative;padding-block:clamp(44px,6vw,84px)}
+.g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px clamp(32px,5vw,72px);align-items:center}
+.case h2+p{font-size:clamp(17px,1.7vw,20px);line-height:1.45;font-weight:500;margin-top:14px;max-width:46ch}
+.case ul{padding:0;list-style:none;margin-top:24px;display:grid;gap:12px;max-width:62ch}
+.case li{padding-top:12px;border-top:1px solid color-mix(in srgb,currentColor 32%,transparent)}
+.case li b{font-weight:700}
+.meta{margin-top:22px;font-size:15px;max-width:62ch}
+.go{display:flex;flex-wrap:wrap;gap:10px 12px;margin-top:22px}
+.go a{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px}
+.sa{background:var(--or);color:#12161c}.sa .go a,.so .go a{background:#12161c;color:#fff}
+.so{background:var(--ye);color:#16181d;padding-bottom:calc(clamp(44px,6vw,84px) + 22px)}
+.fo{background:var(--bl);color:#fff}.fo .go a,.fa .go a{background:#fff;color:#141d42}
+.fa{background:var(--ni);color:#fff}
+.go a:hover{text-decoration:underline}
+.phones{display:flex;justify-content:center;gap:5%}
+.phones div{width:44%;aspect-ratio:370/600;border-radius:30px 30px 0 0;overflow:hidden;position:relative}
+.phones div:last-child{margin-top:44px}
+.phones img{position:absolute;width:136.6%;max-width:none;left:-18.3%;top:0;transform:translateY(-33.3%)}
+.shot img{display:block;width:100%;height:auto;border-radius:14px}
+.shot figcaption{font-size:14px;margin-top:10px}
+.flow{display:grid;gap:10px}
+.flow p{background:#fff;color:#16181d;border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;font-weight:500}
+.flow i{font-style:normal;font-weight:700;font-size:14px;padding:4px 12px;border-radius:8px;color:#fff}
+.flow p:last-child{background:#16181d;color:#fff}
+.turn{display:grid;gap:16px}.turn .msg{background:#d9fdd3;color:#12201a;border-radius:18px 18px 4px 18px;padding:16px 20px;font-size:17px;line-height:1.75;max-width:88%;font-weight:500}.draft{background:#fff;color:#16181d;border-radius:16px;padding:20px 22px;width:88%;justify-self:end}.draft p{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #dcdce0;padding-top:9px;margin-top:9px;font-weight:500}.draft b{font-weight:700}.draft .q{background:var(--ye);border-radius:6px;padding:0 10px}.turn small{font-size:14px}
+.plain{padding-block:clamp(44px,6vw,84px)}
+.plain+.plain{border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 40px;padding-block:24px;border-top:2px solid var(--ink)}
+.job:first-of-type{margin-top:28px}
+.job span{color:var(--soft)}.job p{max-width:70ch}.job p+p{margin-top:8px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px;margin-top:28px}
+.how p{color:var(--soft);margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 72px}
+dl{display:grid;grid-template-columns:minmax(0,132px) minmax(0,1fr);gap:14px 20px;margin-top:24px}
+dt{font-weight:700}dd{color:var(--soft)}
+.edu p{margin-top:8px;color:var(--soft)}.edu h3{margin-top:24px}
+footer{background:var(--or);color:#12161c;padding-block:clamp(40px,5vw,72px)}
+footer .in{display:flex;flex-wrap:wrap;gap:24px 60px;align-items:end;justify-content:space-between}
+footer ul{list-style:none;padding:0;display:grid;gap:6px;font-weight:500}footer li a{display:inline-block;padding-block:8px;overflow-wrap:anywhere}
+@media(max-width:820px){.top,.g,.two{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}.poster{grid-template-columns:1fr 1fr;height:auto}.poster a{height:46vw}nav b{width:100%}.phones{width:100%;max-width:440px;margin-inline:auto}.p4 img{height:108%;right:-30%;top:-13%;bottom:auto}}
+@media(max-width:480px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="in">
+  <nav aria-label="Main"><b>Omar Suleiman</b><a href="#saree3">Products</a><a href="#ai">AI</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <div class="top">
+    <h1>I take products from an empty repo to people using them every day.</h1>
+    <p>Full-stack and AI product engineer in the Galilee, Israel. Six years with React, React Native and Node.js in delivery, travel, medical commerce and field safety, with AI features running inside two of those systems.</p>
+  </div>
+</header>
+<div class="poster">
+  <a class="p1" href="#saree3"><span>Saree3</span><img src="img/saree3-home.webp" alt="Saree3 app home screen"></a>
+  <a class="p3" href="#ai" aria-label="AI in production"><span>AI in production</span><i dir="rtl">بيتزا 45 وكبيرة 60، زيتون بـ5</i><i class="r" dir="rtl"><b>بيتزا</b><u>وسط<em>₪45</em></u><u>كبيرة<em>₪60</em></u><u>إضافة زيتون<em>₪5</em></u></i></a>
+  <a class="p2" href="#safety" aria-label="Safety Officer"><span>Safety Officer</span><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M15 34 38 57 86 8" fill="none" stroke="#16181d" stroke-width="18"/></svg></a>
+  <a class="p4" href="#fajr"><span>Rijal al-Fajr</span><img src="img/fajr-home.webp" alt="Illustrated mosques on the Rijal al-Fajr home page"></a>
+</div>
+
+<main>
+<section class="case sa" id="saree3"><div class="in g">
+  <div>
+    <h2>Saree3</h2>
+    <p>A food and market delivery marketplace, live in Bu'eine-Nujeidat with more than 60 local stores and about 5,000 products.</p>
+    <ul>
+      <li><b>The problem.</b> The platform was a vendor-built Laravel system that was slow to change, and real customers were already ordering on it.</li>
+      <li><b>What I did.</b> I led a full replacement: a NestJS and PostgreSQL API, a three-language admin panel, and one Expo app that serves customers, stores and drivers.</li>
+      <li><b>The hard part.</b> Moving about 2,000 customer accounts and 4,600 menu products off the old MariaDB with an importer that can be run again safely, so customers could keep their accounts.</li>
+      <li><b>In the shop.</b> A browser page on the store's till accepts an order, rings and prints the receipt, because busy stores were missing orders on a phone.</li>
+    </ul>
+    <p class="meta">Product owner and lead engineer. NestJS, Fastify, Prisma, PostgreSQL, Socket.IO, React, MUI, React Native, Expo, Claude API, DigitalOcean.</p>
+    <p class="go"><a href="https://saree3app.net">Website</a><a href="https://apps.apple.com/app/id6780177033">App Store</a><a href="https://play.google.com/store/apps/details?id=net.iblox.fast">Google Play</a></p>
+  </div>
+  <div class="phones"><div><img src="img/saree3-home.webp" alt="Home screen with categories, offers and stores in Arabic"></div><div><img src="img/saree3-tracking.webp" alt="Order tracking with the driver on a map"></div></div>
+</div></section>
+
+<section class="case fo" id="ai"><div class="in g">
+  <div class="turn" role="img" aria-label="Example: a messy Arabic menu message becomes a structured draft, with one price marked as missing for a person to fill in">
+    <p class="msg" dir="rtl">مرحبا هاي المنيو، شاورما دجاج رغيف 25 وصحن 40، وفي كمان صحن لحمة. بدون بصل ببلاش، وحمص زيادة بـ5</p>
+    <div class="draft" dir="rtl"><h3>مسودة المنيو</h3>
+      <p>شاورما دجاج، رغيف<b>₪25</b></p><p>شاورما دجاج، صحن<b>₪40</b></p><p>صحن لحمة<b class="q">ناقص السعر</b></p><p>إضافة حمص<b>₪5</b></p><p>بدون بصل<b>مجاناً</b></p></div>
+    <small>Invented example. A person corrects the draft, then saves it.</small>
+  </div>
+  <div>
+    <h2>AI in production</h2>
+    <p>Models doing real work inside business systems, with a person in charge of the result.</p>
+    <ul>
+      <li><b>Menus from messy notes.</b> Store owners send Saree3 messages, photos, PDFs and links. Claude turns them into a structured draft, matches photos to dishes, and the team reviews it before saving.</li>
+      <li><b>Email triage for a travel company.</b> At Koh Global, the system reads hotel replies and their attachments, decides whether a booking was accepted, declined or partly accepted, and can ask for missing details. Unsure answers go to staff, and a monthly budget limits usage.</li>
+      <li><b>Data from documents.</b> Flight itineraries and passport images become form fields that staff would otherwise type.</li>
+      <li><b>Building with agents.</b> I work daily with Claude Code through written specs, project playbooks and custom skills. I also built a full shop-management prototype as an experiment, to learn where this way of working breaks.</li>
+      <li><b>Generative media.</b> Images, video and voice for Saree3's campaigns, made with Gemini and Veo.</li>
+    </ul>
+    <p class="meta">Claude API, OpenAI API, structured outputs, vision, Zod validation, human review.</p>
+  </div>
+</div></section>
+
+<section class="case so" id="safety"><div class="in g">
+  <div>
+    <h2>Safety Officer</h2>
+    <p>Site inspections finished on the phone, with the PDF report ready before the officer leaves.</p>
+    <ul>
+      <li><b>The problem.</b> A safety officer photographed sites all day, then spent one to two hours per workplace writing the report at a desk.</li>
+      <li><b>First version.</b> A React Native app with checklists for construction, roads and traffic work that builds the report on the spot. The officer it was made for has used it daily for about four years.</li>
+      <li><b>The rebuild.</b> In November 2026 I turned it into a platform for many organisations: offline-safe sync, drawing on photos, editable checklists, branded reports and an admin panel.</li>
+      <li><b>The hard part.</b> Field work has no reliable signal. Answers and photos are kept on the device and upload on their own when the connection returns.</li>
+    </ul>
+    <p class="meta">Designer, engineer and owner. The new platform is in staging; the original stays in daily use. React Native, Expo, NestJS, PostgreSQL, React.</p>
+  </div>
+  <div class="flow" role="img" aria-label="Example inspection: guard rails OK, scaffold tag not OK with a photo, first aid kit OK, then report ready">
+    <p>Guard rails on open edges<i style="background:#2e7d32">OK</i></p>
+    <p>Scaffold inspection tag<i style="background:#c62828">Not OK, photo added</i></p>
+    <p>First aid kit on site<i style="background:#2e7d32">OK</i></p>
+    <p>Crane exclusion zone<i style="background:#6b7787">Not relevant</i></p>
+    <p>Report ready to share<i style="background:#ffc400;color:#16181d">PDF</i></p>
+  </div>
+</div></section>
+
+<section class="case fa" id="fajr"><div class="in g">
+  <div>
+    <h2>Rijal al-Fajr</h2>
+    <p>Attendance for a 21-day community programme across three mosques, run by volunteers.</p>
+    <ul>
+      <li><b>What it does.</b> Each participant gets a printed QR card. A volunteer scans it at the door, and the person sees their days, streak and rank.</li>
+      <li><b>The constraint.</b> The programme had a fixed opening day. The first commit was on 1 December 2026 and the doors opened on 5 December.</li>
+      <li><b>What came next.</b> A group in Sakhnin asked for it too, so the same code now builds a second site with its own mosques and dates.</li>
+    </ul>
+    <p class="meta">Volunteer engineer. NestJS, PostgreSQL, React, Docker, GitHub Actions.</p>
+    <p class="go"><a href="https://fajr.itekx.co">Visit the site</a></p>
+  </div>
+  <figure class="shot"><img src="img/fajr-home.webp" width="1280" height="800" loading="lazy" alt="Rijal al-Fajr home page with three illustrated mosques at dawn"></figure>
+</div></section>
+
+<section class="plain" id="work"><div class="in">
+  <h2>Where I've worked</h2>
+  <div class="job"><div><h3>Koh Global</h3><span>2025 to present</span></div><div><p>CRM and ERP for a travel company, replacing paper workflows for trips, bookings, suppliers and finance. Operational capacity rose by 400% and errors fell by about 50%, according to company management.</p><p>I lead the frontend and contribute to the Node.js API, including its AI features. React, TypeScript, Tailwind, Express, TypeORM, MySQL, OpenAI API.</p></div></div>
+  <div class="job"><div><h3>MedexSepeti</h3><span>2023 to 2025, remote</span></div><div><p>Medical marketplace with many sellers and more than 15,000 customers. Core frontend contributor on both the admin panel and the consumer site: orders, roles and permissions, campaigns, bulk operations and a full redesign.</p><p>React, Next.js, TypeScript, Tailwind.</p></div></div>
+  <div class="job"><div><h3>Tektik</h3><span>2020 to 2022</span></div><div><p>Full-stack developer on production applications, including ERP modules and a chatbot dashboard.</p><p>React, Node.js, Express, PostgreSQL, GCP.</p></div></div>
+</div></section>
+
+<section class="plain"><div class="in">
+  <h2>How I work</h2>
+  <div class="how">
+    <div><h3>I start with the person using it</h3><p>A driver, a shopkeeper or a safety officer tells me what gets in the way. Feature lists come second.</p></div>
+    <div><h3>I work with AI agents and own the result</h3><p>I write the spec, make the decisions and review the changes. Claude Code does much of the typing. Decisions are written down in the repo.</p></div>
+    <div><h3>I check before I ship</h3><p>Unit and end-to-end tests, protected production data, and outside code review when money or security is involved.</p></div>
+  </div>
+</div></section>
+
+<section class="plain" id="skills"><div class="in two">
+  <div><h2>Skills</h2><dl>
+    <dt>Frontend</dt><dd>React, Next.js, TypeScript, MUI, Tailwind, right-to-left and multilingual interfaces</dd>
+    <dt>Mobile</dt><dd>React Native, Expo, over-the-air updates, push, maps, background location, offline sync</dd>
+    <dt>Backend</dt><dd>Node.js, NestJS, Express, PostgreSQL, MySQL, Prisma, TypeORM, Socket.IO</dd>
+    <dt>AI</dt><dd>Claude and OpenAI APIs, structured outputs, vision and document extraction, classification, prompt design, cost limits and human review</dd>
+    <dt>Running it</dt><dd>DigitalOcean, nginx, Docker, GitHub Actions, data migrations</dd>
+  </dl></div>
+  <div class="edu"><h2>Education</h2><h3>B.Sc. Computer Engineering, Honours</h3><p>Istanbul Bilgi University, 2020. GPA 3.31 of 4.00, taught in English. Courses included artificial intelligence, natural language processing, image processing, databases and networks.</p><h3>DevOps Engineering Bootcamp</h3><p>Analiza College</p><h3>Languages</h3><p>Arabic (native), English (professional), Turkish (intermediate), Hebrew (improving)</p></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="in"><h2>Building something people will use on a busy day? Write to me.</h2>
+<ul><li><a href="mailto:omar.soliman306@gmail.com">omar.soliman306@gmail.com</a></li><li><a href="https://www.linkedin.com/in/omarxs">linkedin.com/in/omarxs</a></li><li><a href="https://github.com/omarxs2">github.com/omarxs2</a></li></ul></div></footer>
+</body>
+</html>
